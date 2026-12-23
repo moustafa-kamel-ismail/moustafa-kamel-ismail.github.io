@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moustafa Ismail</title>
+<meta name="description" content="Moustafa Ismail is a PhD candidate in theoretical physics at the University of New Hampshire. He works on general relativity and quantum gravity, with interests in causal structure, black hole thermodynamics, and the connections between gravity and quantum information.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Moustafa Ismail">
+<meta property="og:description" content="PhD candidate in theoretical physics at the University of New Hampshire, working on general relativity and quantum gravity.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Moustafa Ismail","jobTitle":"PhD candidate in theoretical physics",
+ "affiliation":{"@type":"CollegeOrUniversity","name":"University of New Hampshire"},
+ "sameAs":["https://arxiv.org/a/0009-0007-5581-131X","https://inspirehep.net/authors/3237223","https://scholar.google.com/citations?user=-2dwTi8AAAAJ","https://orcid.org/0009-0007-5581-131X","https://www.linkedin.com/in/moustafa-kamel-ismail/"]}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M4 3h24L16 16.5zM4 29h24L16 15.5z' fill='%234c7d9c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libertinus+Serif:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;500&display=swap">
+<style>
+/* ---------- Colour ----------
+   paper the page, ink the text, soft the dates and small print, line the hairlines, link everything one can click.
+   The dark values stand here twice, for the system setting and for data-theme="dark". Keep the two the same. */
+:root{
+  color-scheme:light;
+  --paper:#fbfbfa;--ink:#212a34;--soft:#55606c;--line:#d5dce1;--link:#1f4e70;
+  --serif:"Libertinus Serif","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:"Source Sans 3",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --small:400 17px/1.5 var(--sans);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  color-scheme:dark;--paper:#171c22;--ink:#d9dfe5;--soft:#9ba7b3;--line:#303a45;--link:#a8c9de;
+}}
+:root[data-theme=dark]{
+  color-scheme:dark;--paper:#171c22;--ink:#d9dfe5;--soft:#9ba7b3;--line:#303a45;--link:#a8c9de;
+}
+
+/* ---------- Text ---------- */
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 19px/1.55 var(--serif)}
+h1,h2,h3,h4,p,ul,ol{margin:0;padding:0;font-size:inherit;font-weight:inherit;list-style:none}
+p{text-wrap:pretty}
+h1{font-size:clamp(38px,10.6vw,46px);line-height:1.04;letter-spacing:-.012em}
+h2{font-size:32px;line-height:1.15;letter-spacing:-.006em}
+h3{font-size:22px;line-height:1.3;text-wrap:balance}
+h4,b{font-weight:600}
+h4{line-height:1.35;text-wrap:pretty}
+address{font-style:normal}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+.small{font:var(--small);color:var(--soft)}
+
+/* ---------- One grid for the whole page ----------
+   Names and years stand on the left, everything one reads stands on the right. On a phone the two are stacked. */
+.page{max-width:946px;margin-inline:auto;width:calc(100% - 2*max(5vw,20px))}
+.row{display:grid;row-gap:6px;margin-top:30px}
+section{border-top:1px solid var(--line);padding-block:32px 48px}
+section>.row:first-child{margin-top:0;row-gap:14px}
+
+/* ---------- First screen ---------- */
+nav{display:flex;flex-wrap:wrap;gap:0 14px;padding-block:16px 26px;font:var(--small);font-size:16px}
+nav a{padding-block:8px;color:var(--ink);text-decoration:none}
+nav a:hover{text-decoration:underline}
+.who{grid-template-columns:minmax(0,1fr) auto;column-gap:22px;margin:0 0 44px}
+.photo{grid-area:1/2;display:block;width:clamp(104px,30vw,150px);height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.name{display:contents}
+h1{align-self:end}
+.role{grid-column:1/3;margin-top:16px;color:var(--soft);line-height:1.4}
+.role a{color:inherit}
+.about{grid-column:1/3;margin-top:20px;font-size:21px;line-height:1.5}
+.find{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:18px;font:var(--small)}
+.find a{display:inline-block;padding-block:7px}
+
+/* ---------- Lists ---------- */
+.items>*+*{margin-top:22px}
+.items .small{margin-top:3px}
+.refs{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:3px;font:var(--small)}
+.refs a{padding-block:4px}
+
+/* ---------- From 721 px ---------- */
+@media (min-width:721px){
+  body{font-size:20px}
+  h1{font-size:54px}
+  .row{grid-template-columns:clamp(170px,24vw,230px) minmax(0,1fr);column-gap:clamp(32px,5vw,56px);align-items:first baseline}
+  section{padding-block:44px 64px}
+  .page>.row+.row{margin-top:34px}
+  h3{font-size:23px}
+  nav{gap:0 22px;font-size:17px;padding-block:26px 44px;margin-left:calc(clamp(170px,24vw,230px) + clamp(32px,5vw,56px))}
+  .who{align-items:start;grid-template-rows:auto 1fr;row-gap:0;margin-bottom:64px}
+  .photo{grid-area:1/1/3/2;width:100%}
+  .name{display:block;grid-area:1/2;margin-top:-5px}
+  .role{margin-top:12px}
+  .about{grid-area:2/2;margin-top:22px;font-size:22px}
+}
+
+/* ---------- On paper ---------- */
+@media print{
+  :root,:root[data-theme=dark],:root:not([data-theme=light]){color-scheme:light;--paper:#fff;--ink:#000;--soft:#444;--line:#bbb;--link:#000;--small:400 9pt/1.4 var(--sans)}
+  @page{margin:16mm}
+  .page{width:100%;max-width:none}
+  body,.about{font-size:10.5pt}
+  h1{font-size:24pt}
+  h2{font-size:15pt}
+  h3{font-size:11.5pt}
+  nav,#cvfile{display:none!important}
+  .row{grid-template-columns:38mm minmax(0,1fr);column-gap:8mm;margin-top:4mm}
+  .photo{width:32mm}
+  .who{margin-bottom:6mm}
+  section{padding-block:5mm 6mm}
+  .items>*+*{margin-top:3mm}
+  .row,.items>*{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<!--
+  HOW TO UPDATE THIS PAGE
+  A sentence       Press Ctrl+F and type a few of its words. Change the words only, and leave everything between < and > as it is.
+  A new paper      Find PUBLICATIONS below. Copy one <li> ... </li>, paste it at the top of its year, and change the words.
+  A new year       Copy a whole <div class="row"> ... </div> there, put it first, and change the year.
+  A new interest   Find RESEARCH below, copy one <div class="row"> ... </div>, and change the words.
+  A new CV         Replace the file Moustafa-Ismail-CV.pdf and keep its name.
+-->
+
+<header class="page">
+  <nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#cv">CV</a><a href="#contact">Contact</a></nav>
+  <div class="row who">
+    <div class="name">
+      <h1>Moustafa Ismail</h1>
+      <p class="role">PhD candidate in theoretical physics<br><a href="https://www.unh.edu/ceps/physics-astronomy" target="_blank" rel="noopener">Department of Physics and Astronomy</a>, University of New Hampshire</p>
+    </div>
+    <img class="photo" src="moustafa-ismail.jpg" width="480" height="600" alt="Moustafa Ismail, smiling, in a dark suit and red tie in front of an ivy-covered wall">
+    <div class="about">
+      <p>
+        I work on general relativity and quantum gravity.
+        My research interests include the causal structure of spacetime, the thermodynamics of black holes, and the connections between gravity and quantum information.
+        My PhD advisor is <a href="https://www.unh.edu/person/david-mattingly" target="_blank" rel="noopener">David Mattingly</a>.
+      </p>
+      <ul class="find">
+        <li><a href="#cv" id="cvlink">CV</a></li>
+        <li><a href="https://arxiv.org/a/0009-0007-5581-131X" target="_blank" rel="noopener">arXiv</a></li>
+        <li><a href="https://inspirehep.net/authors/3237223" target="_blank" rel="noopener">INSPIRE</a></li>
+        <li><a href="https://scholar.google.com/citations?user=-2dwTi8AAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://orcid.org/0009-0007-5581-131X" target="_blank" rel="noopener">ORCID</a></li>
+        <li><a href="mailto:MoustafaKamel.Ismail@unh.edu">MoustafaKamel.Ismail@unh.edu</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ==================== RESEARCH ==================== -->
+<section id="research" class="page">
+  <div class="row">
+    <h2>Research</h2>
+    <p>
+      General relativity can be treated as a quantum effective field theory at energies far below the Planck scale, but a complete theory of quantum gravity has yet to be established.
+      My approach is to start from principles that such a theory may be expected to respect, such as causality, unitarity, and the laws of thermodynamics.
+      I study how these principles constrain theories of gravity, and what imprint they may leave at low energies.
+    </p>
+  </div>
+  <div class="row">
+    <h3>Causal structure of spacetime</h3>
+    <p>
+      The causal structure of spacetime determines which events can influence which.
+      General relativity guarantees causality only locally, and it admits solutions with closed timelike curves, such as the Gödel universe.
+      Hawking’s chronology protection conjecture states that the laws of physics prevent such curves from appearing, but whether and how they do so remains an open question.
+      I use chronology protection as a guiding principle for constructing geometric extensions of general relativity, and I study what these theories predict.
+    </p>
+  </div>
+  <div class="row">
+    <h3>Black hole thermodynamics</h3>
+    <p>
+      In semiclassical gravity, black holes have a temperature and an entropy, and they obey laws closely analogous to those of thermodynamics.
+      This is usually taken as a sign of an underlying quantum theory, and reproducing the Bekenstein–Hawking entropy is a standard consistency check for theories of quantum gravity.
+      Black hole thermodynamics also depends on the symmetries and the causal structure of the gravitational theory.
+      I study how it changes when these are modified, in particular in Lorentz-violating theories, where signals can propagate faster than light and the Killing horizon need not be a causal boundary.
+    </p>
+  </div>
+  <div class="row">
+    <h3>Gravity and quantum information</h3>
+    <p>
+      Gravity couples universally to energy and momentum, and quantum systems should be no exception.
+      Hence the very act of preparing a quantum state can leave an imprint on the gravitational field, and this imprint may carry information about the state.
+      I am interested in how much information gravity can in principle reveal in this way, and in the implications for quantum communication and the foundations of quantum theory.
+    </p>
+  </div>
+</section>
+
+<!-- ==================== PUBLICATIONS ==================== -->
+<section id="publications" class="page">
+  <div class="row">
+    <h2>Publications</h2>
+    <p>
+      The full list is on <a href="https://arxiv.org/a/0009-0007-5581-131X" target="_blank" rel="noopener">arXiv</a>.
+      You can also find my papers on <a href="https://inspirehep.net/authors/3237223" target="_blank" rel="noopener">INSPIRE</a> and <a href="https://scholar.google.com/citations?user=-2dwTi8AAAAJ" target="_blank" rel="noopener">Google Scholar</a>.
+    </p>
+  </div>
+  <div class="row">
+    <h3>2026</h3>
+    <ol class="items">
+      <li>
+        <h4>Gravity as a side channel in quantum key distribution</h4>
+        <p>M. Ismail and D. Mattingly</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2612.35934" target="_blank" rel="noopener">arXiv:2612.35934</a></p>
+      </li>
+      <li>
+        <h4>Metric-affine gravity with dynamical chronology protection and no gradient instabilities</h4>
+        <p>M. Ismail and D. Mattingly</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2612.09248" target="_blank" rel="noopener">arXiv:2612.09248</a></p>
+      </li>
+      <li>
+        <h4>Asymptotic æther misalignment and universal-horizon mechanics</h4>
+        <p>W. Arata, M. Ismail, S. Liberati, L. Martin, D. Mattingly, and G. Neri</p>
+        <p class="refs"><a href="https://arxiv.org/abs/2610.12559" target="_blank" rel="noopener">arXiv:2610.12559</a></p>
+      </li>
+      <li>
+        <h4>Einstein-æther elliptic charges and the first law of asymptotically AdS black holes</h4>
+        <p>W. Arata, M. Ismail, S. Liberati, L. Martin, D. Mattingly, and G. Neri</p>
+        <p class="refs"><a href="https://doi.org/10.1007/JHEP11(2026)205" target="_blank" rel="noopener">JHEP 11 (2026) 205</a><a href="https://arxiv.org/abs/2606.27437" target="_blank" rel="noopener">arXiv:2606.27437</a></p>
+      </li>
+      <li>
+        <h4>Metric-affine gravity with dynamical chronology protection</h4>
+        <p>M. Ismail and D. Mattingly</p>
+        <p class="refs"><a href="https://doi.org/10.1103/gjpb-rhzd" target="_blank" rel="noopener">Phys. Rev. D 114, 104022 (2026)</a><a href="https://arxiv.org/abs/2604.08511" target="_blank" rel="noopener">arXiv:2604.08511</a></p>
+        <p class="small">Covered by <a href="https://www.sciencealert.com/gravity-may-protect-the-universe-from-time-travel-paradoxes-but-theres-a-catch" target="_blank" rel="noopener">ScienceAlert</a> and 16 other outlets in nine countries.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ==================== TEACHING ==================== -->
+<section id="teaching" class="page">
+  <div class="row">
+    <h2>Teaching</h2>
+    <p>
+      I have been teaching physics at UNH since 2021.
+      A point I try to get across is that physics is more than mere mathematics.
+      For this reason, I emphasize cause and effect wherever possible.
+    </p>
+  </div>
+  <div class="row">
+    <h3>Lecture notes</h3>
+    <ul class="items">
+      <li>
+        <h4><a href="https://drive.google.com/file/d/1QGgRF_qaXhGzV5CCmPEjFRiGt0AHQdQw/view" target="_blank" rel="noopener">Mechanics in Five Weeks</a> (PDF)</h4>
+        <p>
+          These are my lecture notes for Introduction to Physics I (PHYS 401), free for anyone to read.
+          They are informal enough to be read outside class, but still careful enough that the physics is done properly.
+          They also trace the long debate about motion, from Aristotle through Ibn Sīnā, Buridan, and Galileo to Newton.
+        </p>
+      </li>
+    </ul>
+  </div>
+  <div class="row">
+    <h3>Courses</h3>
+    <ul class="items">
+      <li><p><b>Introduction to Physics I</b> (PHYS 401), course instructor</p><p class="small">Summers 2023, 2025, and 2026. Intensive five-week course. Responsible for all lectures, labs, assignments, and exams.</p></li>
+      <li><p><b>Quantum Mechanics I</b> (PHYS 701), teaching assistant</p><p class="small">Fall 2026. Recitations.</p></li>
+      <li><p><b>Introductory physics</b>, teaching assistant</p><p class="small">Since 2021. Labs, recitations, and help sessions.</p></li>
+    </ul>
+  </div>
+  <div class="row">
+    <h3>Tutoring center</h3>
+    <ul class="items">
+      <li><p><b>Physics Assistance and Resources Center</b>, management TA</p><p class="small">Fall 2026</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ==================== CV ==================== -->
+<section id="cv" class="page">
+  <div class="row">
+    <h2>CV</h2>
+    <p><span id="cvfile" hidden>My full CV is available as a <a href="Moustafa-Ismail-CV.pdf" target="_blank" rel="noopener">PDF file</a>. </span>A short version is below.</p>
+  </div>
+  <div class="row">
+    <h3>Education</h3>
+    <ul class="items">
+      <li><p><b>PhD in Physics</b>, University of New Hampshire</p><p class="small">2021 to 2028 (expected). Advised by David Mattingly.</p></li>
+      <li><p><b>BSc in Physics of the Earth and Universe</b>, <i>cum laude</i>, University of Science and Technology at Zewail City, Egypt</p><p class="small">2017 to 2021. Concentration in high energy physics.</p></li>
+    </ul>
+  </div>
+  <div class="row">
+    <h3>Honors</h3>
+    <ul class="items">
+      <li><p><b>Professor James M. E. Harper Fellowship</b>, University of New Hampshire</p><p class="small">2022 to 2023</p></li>
+      <li><p><b>Provost’s Honors Roll</b>, Zewail City</p><p class="small">2021</p></li>
+    </ul>
+  </div>
+  <div class="row">
+    <h3>Talks</h3>
+    <ul class="items">
+      <li><p><b>Quantum Gravity Phenomenology through the Lens of Chronology Protection</b>, 24th Eastern Gravity Meeting, University of New Hampshire</p><p class="small">May 2025. Contributed.</p></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<!-- ==================== CONTACT ==================== -->
+<footer>
+<section id="contact" class="page">
+  <div class="row">
+    <h2>Contact</h2>
+    <div class="items">
+      <p class="refs"><a href="mailto:MoustafaKamel.Ismail@unh.edu">MoustafaKamel.Ismail@unh.edu</a><a href="https://www.linkedin.com/in/moustafa-kamel-ismail/" target="_blank" rel="noopener">LinkedIn</a></p>
+      <address>Department of Physics and Astronomy<br>University of New Hampshire<br>DeMeritt Hall, 9 Library Way<br>Durham, NH 03824, USA</address>
+    </div>
+  </div>
+</section>
+</footer>
+
+<script>
+/* Small typography, so that the sentences above can stay plain text.
+   "I", initials and course numbers are kept on the same line as the word that follows. */
+{
+  const texts = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+  while (texts.nextNode()) {
+    const t = texts.currentNode;
+    if (t.parentNode.nodeName !== 'SCRIPT') t.data = t.data
+      .replace(/(^|[\s—(])I (?=[a-z])/g, '$1I\u00a0').replace(/\b(Physics|Mechanics) (?=I\b)/g, '$1\u00a0')
+      .replace(/\b([A-Z]\.) (?=[A-Z])/g, '$1\u00a0').replace(/PHYS (?=\d)/g, 'PHYS\u00a0');
+  }
+}
+/* The CV as a PDF lies beside this page on the public site. Where it does not,
+   the links to it stay hidden and "CV" at the top leads to the section on this page. */
+{
+  const file = document.getElementById('cvfile'), pdf = file.querySelector('a').href;
+  const show = () => { file.hidden = false; const top = document.getElementById('cvlink'); top.href = pdf; top.target = '_blank'; top.rel = 'noopener'; };
+  if (location.protocol === 'file:') show();
+  else fetch(pdf, {method: 'HEAD'}).then(answer => { if (answer.ok) show(); }).catch(() => {});
+}
+</script>
+</body>
+</html>
