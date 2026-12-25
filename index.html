@@ -139,8 +139,8 @@ button:hover{text-decoration-style:solid}
   nav a{padding-block:14px}
   .links{gap:22px}
   .me{display:block;font:400 21px/1 var(--serif);white-space:nowrap;visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
-  .stuck .me{visibility:visible;opacity:1}
-  .stuck .me:hover{text-decoration:none}
+  .named .me{visibility:visible;opacity:1}
+  .named .me:hover{text-decoration:none}
   .who{align-items:start;grid-template-rows:auto 1fr;row-gap:0;margin:32px 0 64px}
   .photo{grid-area:1/1/3/2;width:100%}
   .name{display:block;grid-area:1/2;margin-top:-5px}
@@ -409,7 +409,7 @@ button:hover{text-decoration-style:solid}
     <ul class="items">
       <li><p><b>Introduction to Physics I</b> (PHYS 401), course instructor</p><p class="small">Summers 2023, 2025, and 2026. Intensive five-week course with lectures, labs, assignments, and exams.</p></li>
       <li><p><b>Quantum Mechanics I</b> (PHYS 701), teaching assistant</p><p class="small">Fall 2026. Recitations.</p></li>
-      <li><p><b>Introductory physics</b>, teaching assistant</p><p class="small">Since 2021. Labs, recitations, and help sessions.</p></li>
+      <li><p><b>Introductory physics</b>, teaching assistant</p><p class="small">Since 2021. Labs, recitations, and help sessions. Lead TA for the PHYS 407 studio in spring 2026.</p></li>
     </ul>
   </div>
   <div class="row">
@@ -494,8 +494,9 @@ button:hover{text-decoration-style:solid}
 /* The links at the top. The name joins them once the large one is out of sight, and the current section is underlined. */
 {
   const nav = document.querySelector('nav'), links = [...nav.querySelectorAll('.links a')], parts = links.map(a => document.querySelector(a.hash));
-  new IntersectionObserver(([name]) => nav.classList.toggle('stuck', !name.isIntersecting)).observe(document.querySelector('h1'));
+  new IntersectionObserver(([name]) => nav.classList.toggle('named', !name.isIntersecting), {rootMargin: '-44px 0px 0px'}).observe(document.querySelector('h1'));
   const mark = () => {
+    nav.classList.toggle('stuck', scrollY > 20);
     const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
     const here = end ? parts.at(-1) : parts.findLast(part => part.getBoundingClientRect().top < 120);
     links.forEach((a, i) => parts[i] === here ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
